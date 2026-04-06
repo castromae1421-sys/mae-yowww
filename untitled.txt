@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayo, it’s Mae-yowww!!!</title>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', sans-serif;
+scroll-behavior: smooth;
+}
+body {
+background: linear-gradient(to right, #eaf6ff, #f7fbff);
+color: #333;
+}
+/* Navbar */
+nav {
+display: flex;
+justify-content: space-between;
+padding: 20px 40px;
+background: white;
+box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+nav h1 {
+color: #4da6ff;
+}
+nav a {
+margin-left: 20px;
+text-decoration: none;
+color: #333;
+font-weight: 500;
+}
+nav a:hover {
+color: #4da6ff;
+}
+/* Hero */
+.hero {
+text-align: center;
+padding: 100px 20px;
+animation: fadeIn 1s ease-in;
+}
+.hero h2 {
+font-size: 42px;
+margin-bottom: 15px;
+}
+.hero span {
+color: #4da6ff;
+}
+.hero button {
+padding: 12px 25px;
+border: none;
+background: #4da6ff;
+color: white;
+border-radius: 25px;
+cursor: pointer;
+}
+.hero button:hover {
+background: #3399ff;
+}
+/* About */
+.about {
+padding: 60px 20px;
+text-align: center;
+animation: fadeUp 1s ease;
+}
+.about h2 {
+margin-bottom: 20px;
+}
+.about p {
+max-width: 600px;
+margin: auto;
+line-height: 1.6;
+color: #555;
+}
+/* Gallery */
+.gallery {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 20px;
+padding: 40px;
+}
+.gallery img {
+width: 100%;
+border-radius: 15px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+transition: 0.3s;
+}
+.gallery img:hover {
+transform: scale(1.05);
+}
+/* Footer */
+footer {
+text-align: center;
+padding: 20px;
+background: white;
+}
+footer a {
+color: #4da6ff;
+text-decoration: none;
+}
+/* Animations */
+@keyframes fadeIn {
+from {opacity: 0;}
+to {opacity: 1;}
+}
+@keyframes fadeUp {
+from {
+opacity: 0;
+transform: translateY(30px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+</style>
+</head>
+<body>
+<nav>
+<h1>Mae-yowww!!!</h1>
+<div>
+<a href="#home">Home</a>
+<a href="#about">About Me</a>
+</div>
+</nav>
+<section class="hero" id="home">
+<h2>Ayo, it’s <span>Mae-yowww!!!</span> 👋</h2>
+<p>Welcome to my personal space on the internet 💙</p>
+<button onclick="showMessage()">Say Hi 👀</button>
+</section>
+<section class="about" id="about">
+<h2>About Me 💙</h2>
+<p>
+I'm currently taking up Bachelor of Science in Nursing. 
+I'm loud, always curious about everything, and I love my family and friends. 
+I can always keep up with your humor, so expect good vibes when you're around me 😆
+</p>
+</section>
+<!-- Gallery -->
+<section class="gallery">
+<img src="photo1.jpg" alt="Mae Photo 1">
+<img src="photo2.jpg" alt="Mae Photo 2">
+</section>
+<footer>
+<p>Follow me on Instagram 💙</p>
+<a href="https://instagram.com/giyo.com__">@giyo.com__</a>
+<p>© 2026 Mae-yowww!!!</p>
+</footer>
+<script>
+function showMessage() {
+alert("Hey there! Thanks for visiting my site 😄");
+}
+</script>
+</body>
+</html>
